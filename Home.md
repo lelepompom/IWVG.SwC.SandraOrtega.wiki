@@ -34,7 +34,7 @@ Se parte de la clase User, que maneja 'id', 'name' y 'familyName'. Se pide:
 
 # DecimalCollection:
 Se parte de la clase DecimalCollection, que maneja una colección de valores decimales de tipo double. Se pide:
-### Incluir en método menor
+### Incluir el método menor
 1. Crear el método lower() que:
    * Compruebe que la colección exista y no esté vacía
    * Lance una excepción en caso contrario
